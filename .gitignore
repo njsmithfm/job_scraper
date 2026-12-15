@@ -1,2 +1,4 @@
 pdfs/
 job_scraper.ipynb
+jobs.tsv
+.venv/
